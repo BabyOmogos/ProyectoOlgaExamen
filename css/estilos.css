@@ -1,0 +1,84 @@
+:root {
+  --rojo: #d60800;
+  --navbar: #a32521;
+  --fondo: #702f2d;
+  --texto: #3d2625;
+}
+
+.pagina-fondo {
+  background: var(--fondo);
+  color: #fff;
+}
+
+.pagina-fondo .titulo {
+  color: var(--rojo);
+}
+
+body {
+  background: #fff;
+  color: var(--texto);
+}
+
+.titulo {
+  color: var(--rojo);
+}
+
+.bg-azul {
+  background-color: var(--navbar) !important;
+  box-shadow: none;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+  background: transparent;
+  box-shadow: none;
+}
+
+.titulo2 {
+  color: var(--rojo);
+}
+
+.carousel-inner {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+
+.seccion-historia .card-img-top {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.seccion-historia .card-title {
+  color: var(--navbar);
+  font-weight: 700;
+}
+
+.seccion-historia .card-body {
+  color: var(--texto);
+}
+
+
+footer {
+  background: var(--navbar);
+  color: #fff;
+  padding: 1.5rem 0;
+  margin-top: 2rem;
+}
+
+footer p {
+  color: #fff;
+}
+
+footer.ancho-completo {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+.container > .ancho-completo {
+  width: 100vw;
+  max-width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+}
